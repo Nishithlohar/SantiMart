@@ -1,0 +1,14 @@
+<?php
+
+$conn = mysqli_connect(
+    "localhost",
+    "root",
+    "",
+    "santimart"
+);
+
+if(!$conn){
+    die("Database Failed");
+}
+
+?>
